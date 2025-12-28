@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy Blox | ร้านค้า Roblox อันดับ 1</title>
+    <style>
+        /* สไตล์ธีม Galaxy */
+        body {
+            margin: 0;
+            font-family: 'Kanit', sans-serif;
+            background: radial-gradient(circle, #1b2735 0%, #090a0f 100%);
+            color: white;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container { padding: 50px 20px; }
+
+        h1 { color: #a29bfe; text-shadow: 0 0 15px #6c5ce7; font-size: 3rem; }
+
+        /* ปุ่มต่างๆ */
+        .btn {
+            background: linear-gradient(45deg, #6c5ce7, #a29bfe);
+            border: none;
+            padding: 15px 30px;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: 0.3s;
+            margin: 10px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover { transform: scale(1.1); box-shadow: 0 0 20px #a29bfe; }
+
+        /* หน้าซ่อน/แสดง */
+        .page { display: none; }
+        .active { display: block; }
+
+        /* เมนูสินค้า */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        .item-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(162, 155, 254, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div id="login-page" class="page active">
+        <h1>🌌 GALAXY BLOX</h1>
+        <p>ยินดีต้อนรับสู่จักรวาลแห่งการขายไอเทม Blox Fruits</p>
+        <div style="margin-top: 30px;">
+            <input type="text" placeholder="ชื่อผู้ใช้" style="padding:10px; border-radius:5px;"><br><br>
+            <input type="password" placeholder="รหัสผ่าน" style="padding:10px; border-radius:5px;"><br><br>
+            <button class="btn" onclick="showPage('service-page')">เข้าสู่ระบบ / สมัครสมาชิก</button>
+        </div>
+    </div>
+
+    <div id="service-page" class="page">
+        <h1>เลือกบริการของเรา</h1>
+        <div class="grid">
+            <button class="btn" onclick="showPage('id-page')">🍗 ไอดีไก่ตัน</button>
+            <button class="btn" onclick="showPage('farm-page')">⚔️ บริการหาของ</button>
+        </div>
+        <button onclick="showPage('login-page')" style="color: gray; background: none; border: none; cursor: pointer;">ออกจากระบบ</button>
+    </div>
+
+    <div id="id-page" class="page">
+        <h1>🍗 หมวดไอดีไก่ตัน</h1>
+        <div class="grid">
+            <div class="item-card"><h3>ไก่ตันเลเวลตัน</h3><p>ราคา 50฿</p><button class="btn">ซื้อ</button></div>
+            <div class="item-card"><h3>ไก่ตันหมัดพระเจ้า</h3><p>ราคา 150฿</p><button class="btn">ซื้อ</button></div>
+            <div class="item-card"><h3>ไก่ตันดาบคู่</h3><p>ราคา 200฿</p><button class="btn">ซื้อ</button></div>
+            <div class="item-card"><h3>ไก่ตันกีตาร์</h3><p>ราคา 180฿</p><button class="btn">ซื้อ</button></div>
+            <div class="item-card"><h3>ไก่ตันผลตื่น</h3><p>ราคา 120฿</p><button class="btn">ซื้อ</button></div>
+            <div class="item-card"><h3>ไก่ตัน V4 ขั้นสูง</h3><p>ราคา 450฿</p><button class="btn">ซื้อ</button></div>
+        </div>
+        <button class="btn" onclick="showPage('service-page')">กลับไปหน้าบริการ</button>
+    </div>
+
+    <div id="farm-page" class="page">
+        <h1>⚔️ บริการหาของ / ฟาร์ม</h1>
+        <div class="grid">
+            <div class="item-card"><h3>ฟาร์มเลเวล 1-2550</h3><p>ราคา 100฿</p><button class="btn">จ้าง</button></div>
+            <div class="item-card"><h3>หาดาบ CDK</h3><p>ราคา 250฿</p><button class="btn">จ้าง</button></div>
+            <div class="item-card"><h3>หาผลปิศาจในตำนาน</h3><p>ราคา 300฿</p><button class="btn">จ้าง</button></div>
+            <div class="item-card"><h3>ฟาร์มมาสเตอรี่</h3><p>ราคา 50฿</p><button class="btn">จ้าง</button></div>
+            <div class="item-card"><h3>ล่าค่าหัว 1M</h3><p>ราคา 150฿</p><button class="btn">จ้าง</button></div>
+            <div class="item-card"><h3>ทำเควสเผ่า V4</h3><p>ราคา 500฿</p><button class="btn">จ้าง</button></div>
+        </div>
+        <button class="btn" onclick="showPage('service-page')">กลับไปหน้าบริการ</button>
+    </div>
+</div>
+
+<script>
+    // ฟังก์ชันสลับหน้าเว็บแบบง่าย
+    function showPage(pageId) {
+        // ซ่อนทุกหน้า
+        document.querySelectorAll('.page').forEach(page => {
+            page.classList.remove('active');
+        });
+        // แสดงหน้าที่เลือก
+        document.getElementById(pageId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
+</body>
+</html>
